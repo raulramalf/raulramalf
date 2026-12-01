@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Raúl Ramírez Alfaro — Desarrollador Backend & Full-Stack"/>
+<img src="./assets/hero.svg" width="100%" alt="Raúl Ramírez Alfaro — Desarrollador Backend & Full-Stack"/>
 
 <a href="https://portfoleraul.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=760&lines=M%C3%B3dulos+de+Odoo+a+medida+con+Python+%2B+PostgreSQL;APIs+REST+con+Java+%2F+Spring+Boot+y+Laravel;Automatizaci%C3%B3n+de+procesos+con+IA%3A+n8n+%C2%B7+Make;De+la+idea+al+despliegue%3A+Docker+%2B+CI;Buscando+mi+pr%C3%B3ximo+equipo+%E2%80%94+Sevilla+o+remoto+%F0%9F%9A%80" alt="Qué hago"/></a>
 
@@ -69,6 +69,8 @@ Backend developer based in **Seville, Spain** (open to **remote**). Hands-on com
 
 <img src="./assets/sections/proyectos.svg" width="100%" alt="03 · Proyectos destacados"/>
 
+<img src="./assets/showcase.svg" width="100%" alt="Capturas reales de mis proyectos"/>
+
 <p align="center">
 <a href="https://browse-me.vercel.app"><img src="./assets/projects/browseme.svg" width="49%" alt="BrowseMe"/></a>
 <a href="https://makeupbyyona.es"><img src="./assets/projects/makeup.svg" width="49%" alt="Makeup by Yona"/></a>
@@ -79,7 +81,7 @@ Backend developer based in **Seville, Spain** (open to **remote**). Hands-on com
 </p>
 <p align="center">
 <a href="https://rros-xi.vercel.app"><img src="./assets/projects/lily.svg" width="49%" alt="Lily OS"/></a>
-<a href="https://dungeons-for-dummies.vercel.app"><img src="./assets/projects/dungeons.svg" width="49%" alt="Dungeons for Dummies"/></a>
+<a href="https://github.com/raulramalf/Dungeons-for-Dummies"><img src="./assets/projects/dungeons.svg" width="49%" alt="Dungeons for Dummies"/></a>
 </p>
 
 <details>

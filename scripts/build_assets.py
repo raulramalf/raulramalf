@@ -370,10 +370,9 @@ def section_svg(num, title, sub, a):
 
 
 if __name__ == "__main__":
+    import immersive  # hero, tarjetas con capturas, qué aporto, cinta y galería
+
     for slug, num, title, sub, a in SECTIONS:
         write(f"sections/{slug}.svg", section_svg(num, title, sub, a))
-    for p in PROJECTS:
-        write(f"projects/{p['slug']}.svg", project_card(p))
-    write("value.svg", value_svg())
     write("timeline.svg", timeline_svg())
-    write("marquee.svg", marquee_svg())
+    immersive.build()
