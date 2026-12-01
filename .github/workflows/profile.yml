@@ -32,7 +32,9 @@ jobs:
       - name: Estadísticas propias
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/stats.py ${{ github.repository_owner }} dist
+        run: |
+          python3 scripts/stats.py ${{ github.repository_owner }} stats-out
+          sudo cp stats-out/stats.svg dist/stats.svg   # dist/ lo crea la acción anterior como root
 
       - name: Publicar en la rama output
         uses: crazy-max/ghaction-github-pages@v4
