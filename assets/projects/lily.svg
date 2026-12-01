@@ -34,7 +34,7 @@
 
 <g class="up d1"><rect x="28" y="28" width="56" height="56" rx="14" fill="url(#ac)"/><text x="56" y="64" text-anchor="middle" class="sans" font-size="21" font-weight="800" fill="#0a0f1f">LY</text></g>
 <text x="100" y="54" class="sans up d1" font-size="25" font-weight="800" fill="#e2e8f0">Lily OS</text>
-<g class="up d2"><rect x="100" y="64" width="221" height="22" rx="11" fill="#c084fc" fill-opacity=".12" stroke="#c084fc" stroke-opacity=".45"/><circle cx="112" cy="75" r="3.5" fill="#c084fc"/><circle class="pulse" cx="112" cy="75" r="3.5" fill="#c084fc"/><text x="121" y="79.5" class="sans" font-size="12" font-weight="600" fill="#c084fc">Sistema operativo · En desarrollo</text></g>
+<g class="up d2"><rect x="100" y="64" width="236" height="22" rx="11" fill="#c084fc" fill-opacity=".12" stroke="#c084fc" stroke-opacity=".45"/><circle cx="112" cy="75" r="3.5" fill="#c084fc"/><circle class="pulse" cx="112" cy="75" r="3.5" fill="#c084fc"/><text x="121" y="79.5" class="sans" font-size="12" font-weight="600" fill="#c084fc">Sistema operativo · En desarrollo</text></g>
 <text x="28" y="122" class="sans up d3" font-size="15" fill="#94a3b8">SO ligero en español sobre Arch Linux (Wayland) con escritorio propio</text>
 <text x="28" y="144" class="sans up d3" font-size="15" fill="#94a3b8">en Qt Quick. Una sola ISO que se ajusta sola a cada equipo.</text>
 <g class="up d4">

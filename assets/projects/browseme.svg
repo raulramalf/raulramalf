@@ -34,7 +34,7 @@
 
 <g class="up d1"><rect x="28" y="28" width="56" height="56" rx="14" fill="url(#ac)"/><text x="56" y="64" text-anchor="middle" class="sans" font-size="21" font-weight="800" fill="#0a0f1f">BM</text></g>
 <text x="100" y="54" class="sans up d1" font-size="25" font-weight="800" fill="#e2e8f0">BrowseMe</text>
-<g class="up d2"><rect x="100" y="64" width="173" height="22" rx="11" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".45"/><circle cx="112" cy="75" r="3.5" fill="#22d3ee"/><circle class="pulse" cx="112" cy="75" r="3.5" fill="#22d3ee"/><text x="121" y="79.5" class="sans" font-size="12" font-weight="600" fill="#22d3ee">Open source · Demo online</text></g>
+<g class="up d2"><rect x="100" y="64" width="185" height="22" rx="11" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".45"/><circle cx="112" cy="75" r="3.5" fill="#22d3ee"/><circle class="pulse" cx="112" cy="75" r="3.5" fill="#22d3ee"/><text x="121" y="79.5" class="sans" font-size="12" font-weight="600" fill="#22d3ee">Open source · Demo online</text></g>
 <text x="28" y="122" class="sans up d3" font-size="15" fill="#94a3b8">Auditoría SEO para pymes explicada en lenguaje sencillo. Reglas</text>
 <text x="28" y="144" class="sans up d3" font-size="15" fill="#94a3b8">deterministas detectan; una IA local (Ollama) solo explica y prioriza</text>
 <text x="28" y="166" class="sans up d3" font-size="15" fill="#94a3b8">lo verificado.</text>

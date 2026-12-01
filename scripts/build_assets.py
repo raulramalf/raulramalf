@@ -78,11 +78,11 @@ PROJECTS = [
          facts=["2FA con TOTP", "3 áreas con permisos", "Automatización n8n"],
          stack=["Laravel 12", "Vue 3", "Inertia", "PostgreSQL", "Redis", "Docker"],
          cta="Ver código →"),
-    dict(slug="invoicely", mono="IP", accent=INDIGO, accent2=VIOLET, title="Invoicely PRO",
-         tag="SaaS full-stack",
-         desc="Facturación para autónomos y pymes: facturas en PDF, gastos, previsión fiscal trimestral (Modelos 303 y 130) y exportación a Excel.",
-         facts=["Multi-tenant", "i18n ES · EN · DE", "PDF vectorial"],
-         stack=["React 18", "Vite", "Node.js", "Express", "PostgreSQL"],
+    dict(slug="metodoesn", mono="ME", accent=GREEN, accent2=CYAN, title="Método ESN",
+         tag="Web para cliente · Multilingüe",
+         desc="Web y catálogo de servicios para un centro de entrenamiento, salud y nutrición, en tres idiomas, sin frameworks y con citas enlazadas a Doctoralia.",
+         facts=["CSRF + honeypot + PDO", "i18n ES · EN · DE", "RGPD y cookies"],
+         stack=["PHP 8", "SQLite", "CSS3", "JavaScript"],
          cta="Ver código →"),
     dict(slug="lily", mono="LY", accent=VIOLET, accent2=PINK, title="Lily OS",
          tag="Sistema operativo · En desarrollo",
@@ -134,7 +134,7 @@ def project_card(p):
     out.append(f'<g class="up d1"><rect x="28" y="28" width="56" height="56" rx="14" fill="url(#ac)"/>'
                f'<text x="56" y="64" text-anchor="middle" class="sans" font-size="21" font-weight="800" fill="#0a0f1f">{e(p["mono"])}</text></g>')
     out.append(f'<text x="100" y="54" class="sans up d1" font-size="25" font-weight="800" fill="{TEXT}">{e(p["title"])}</text>')
-    tw = text_w(p["tag"], 12) + 26
+    tw = text_w(p["tag"], 12.8) + 28
     out.append(f'<g class="up d2"><rect x="100" y="64" width="{tw:.0f}" height="22" rx="11" fill="{a}" fill-opacity=".12" stroke="{a}" stroke-opacity=".45"/>'
                f'<circle cx="112" cy="75" r="3.5" fill="{a}"/><circle class="pulse" cx="112" cy="75" r="3.5" fill="{a}"/>'
                f'<text x="121" y="79.5" class="sans" font-size="12" font-weight="600" fill="{a}">{e(p["tag"])}</text></g>')

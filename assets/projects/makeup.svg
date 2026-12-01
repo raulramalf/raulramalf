@@ -34,7 +34,7 @@
 
 <g class="up d1"><rect x="28" y="28" width="56" height="56" rx="14" fill="url(#ac)"/><text x="56" y="64" text-anchor="middle" class="sans" font-size="21" font-weight="800" fill="#0a0f1f">MY</text></g>
 <text x="100" y="54" class="sans up d1" font-size="25" font-weight="800" fill="#e2e8f0">Makeup by Yona</text>
-<g class="up d2"><rect x="100" y="64" width="235" height="22" rx="11" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".45"/><circle cx="112" cy="75" r="3.5" fill="#f472b6"/><circle class="pulse" cx="112" cy="75" r="3.5" fill="#f472b6"/><text x="121" y="79.5" class="sans" font-size="12" font-weight="600" fill="#f472b6">Cliente real · En producción · Equipo</text></g>
+<g class="up d2"><rect x="100" y="64" width="251" height="22" rx="11" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".45"/><circle cx="112" cy="75" r="3.5" fill="#f472b6"/><circle class="pulse" cx="112" cy="75" r="3.5" fill="#f472b6"/><text x="121" y="79.5" class="sans" font-size="12" font-weight="600" fill="#f472b6">Cliente real · En producción · Equipo</text></g>
 <text x="28" y="122" class="sans up d3" font-size="15" fill="#94a3b8">Web profesional para una maquilladora en Ibiza: citas, reseñas y venta</text>
 <text x="28" y="144" class="sans up d3" font-size="15" fill="#94a3b8">de cursos online con pago Stripe y acceso con caducidad.</text>
 <g class="up d4">

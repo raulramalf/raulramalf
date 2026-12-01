@@ -75,7 +75,7 @@ Backend developer based in **Seville, Spain** (open to **remote**). Hands-on com
 </p>
 <p align="center">
 <a href="https://github.com/raulramalf/SelectoAsesores"><img src="./assets/projects/selecto.svg" width="49%" alt="Selecto Asesores"/></a>
-<a href="https://github.com/raulramalf/Invoicely-App"><img src="./assets/projects/invoicely.svg" width="49%" alt="Invoicely PRO"/></a>
+<a href="https://github.com/raulramalf/Metodoesn"><img src="./assets/projects/metodoesn.svg" width="49%" alt="Método ESN"/></a>
 </p>
 <p align="center">
 <a href="https://rros-xi.vercel.app"><img src="./assets/projects/lily.svg" width="49%" alt="Lily OS"/></a>
@@ -104,9 +104,10 @@ Backend developer based in **Seville, Spain** (open to **remote**). Hands-on com
 - Un flujo **n8n** envía noticias fiscales por webhook a una cola; el asesor las aprueba antes de publicarlas.
 - Entorno completo con **Docker Compose** (Nginx, PHP, PostgreSQL, Redis, Node) y tests con **Pest**.
 
-**🧾 [Invoicely PRO](https://github.com/raulramalf/Invoicely-App)** — React · Node.js/Express · PostgreSQL
-- Cálculo de IVA e IRPF por factura y **previsión trimestral de Modelos 303 y 130**.
-- **PDF vectorial** con PDFKit y exportación ejecutiva a Excel/CSV. **Multi-tenant** por usuario e **i18n ES/EN/DE**.
+**🌿 [Método ESN](https://github.com/raulramalf/Metodoesn)** — PHP 8 nativo · SQLite · CSS3 · JavaScript
+- Sin frameworks: carga inmediata y buenas métricas de Core Web Vitals.
+- Seguridad: **tokens CSRF**, trampa **honeypot** contra spam, consultas preparadas con **PDO** y escape contra XSS.
+- **i18n ES/EN/DE** con persistencia en sesión, páginas legales RGPD y menú accesible (ARIA).
 
 **🌸 [Lily OS](https://github.com/raulramalf/RROS)** — C · Qt 6/QML · Arch Linux · GitHub Actions
 - Escritorio propio (**Lily Shell**, Qt Quick) sobre KWin/Wayland. Herramientas de sistema en **C** probadas con ASan/UBSan.
@@ -119,18 +120,7 @@ Backend developer based in **Seville, Spain** (open to **remote**). Hands-on com
 
 </details>
 
-<details>
-<summary><b>📁 Otros proyectos</b></summary>
-<br/>
-
-| Proyecto | Qué es | Stack |
-|---|---|---|
-| [Taskflow](https://github.com/raulramalf/Taskflow) | Gestor Kanban con drag & drop, subtareas y gráficas | React · Laravel 11 · MySQL |
-| [Método ESN](https://github.com/raulramalf/Metodoesn) | Web y reservas para un centro de entrenamiento, en 3 idiomas | PHP 8 · SQLite · JS |
-| [Modus Operandi](https://github.com/raulramalf/ModusOperandi) | Migración de WordPress a web estática con CMS headless | Astro · Sanity · Cloudflare · Make |
-| [Portfolio](https://github.com/raulramalf/Portfole) | Mi portfolio personal | React 19 · Tailwind 4 · Framer Motion |
-
-</details>
+<p align="center"><sub>Más capturas y detalles de cada proyecto en mi <a href="https://portfoleraul.vercel.app"><b>portfolio</b></a> (React 19 · Tailwind 4 · Framer Motion).</sub></p>
 
 <br/>
 

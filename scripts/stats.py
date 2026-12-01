@@ -73,7 +73,8 @@ def summarize(u):
         elif cur or d is not days[-1]:
             break
     active = sum(1 for d in days if d["contributionCount"] > 0)
-    last30 = [d["contributionCount"] for d in days[-30:]]
+    weeks = cc["contributionCalendar"]["weeks"][-26:]
+    last30 = [sum(d["contributionCount"] for d in w["contributionDays"]) for w in weeks]
     return dict(
         contributions=cc["contributionCalendar"]["totalContributions"],
         commits=cc["totalCommitContributions"],
@@ -145,12 +146,12 @@ def svg(s):
     vals = s["last30"] or [0]
     mx = max(vals) or 1
     bx, by, bw, bh = lx, 296, 568, 82
-    o.append(f'<text x="{lx}" y="{by-bh-12}" class="sans up" font-size="14" font-weight="700" fill="#e2e8f0">Últimos 30 días</text>')
+    o.append(f'<text x="{lx}" y="{by-bh-12}" class="sans up" font-size="14" font-weight="700" fill="#e2e8f0">Contribuciones por semana · últimos 6 meses</text>')
     step = bw / len(vals)
     for i, v in enumerate(vals):
         h = max(2, v / mx * bh)
         col = "#22d3ee" if v else "#1e293b"
-        o.append(f'<rect class="rise" style="animation-delay:{.6 + i*.025:.3f}s" x="{bx + i*step + 1:.1f}" y="{by-h:.1f}" width="{step-3:.1f}" height="{h:.1f}" rx="2" fill="{col}" fill-opacity="{.35 + .65*(v/mx):.2f}"/>')
+        o.append(f'<rect class="rise" style="animation-delay:{.6 + i*.03:.3f}s" x="{bx + i*step + 1:.1f}" y="{by-h:.1f}" width="{step-3:.1f}" height="{h:.1f}" rx="2" fill="{col}" fill-opacity="{.35 + .65*(v/mx):.2f}"/>')
     o.append("</svg>")
     return "\n".join(o)
 
