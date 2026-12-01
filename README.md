@@ -2,161 +2,168 @@
 
 <img src="./assets/header.svg" width="100%" alt="Raúl Ramírez Alfaro — Desarrollador Backend & Full-Stack"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=67E8F9&center=true&vCenter=true&width=720&lines=M%C3%B3dulos+de+Odoo+a+medida+con+Python+%2B+PostgreSQL;APIs+REST+con+Java+%2F+Spring+Boot+y+Laravel;Automatizaci%C3%B3n+de+procesos+con+IA%3A+n8n+%C2%B7+Make;Buscando+puesto+en+Sevilla+o+en+remoto+%F0%9F%9A%80" alt="Typing SVG"/></a>
+<a href="https://portfoleraul.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=760&lines=M%C3%B3dulos+de+Odoo+a+medida+con+Python+%2B+PostgreSQL;APIs+REST+con+Java+%2F+Spring+Boot+y+Laravel;Automatizaci%C3%B3n+de+procesos+con+IA%3A+n8n+%C2%B7+Make;De+la+idea+al+despliegue%3A+Docker+%2B+CI;Buscando+mi+pr%C3%B3ximo+equipo+%E2%80%94+Sevilla+o+remoto+%F0%9F%9A%80" alt="Qué hago"/></a>
 
-<br/>
-
+<p>
 <a href="https://portfoleraul.vercel.app"><img src="https://img.shields.io/badge/Portfolio-portfoleraul.vercel.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/raul-ram%C3%ADrez-alfaro-539433275/"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <img src="https://img.shields.io/badge/Estado-Open_to_work-22c55e?style=for-the-badge" alt="Open to work"/>
+<img src="https://img.shields.io/badge/Sevilla_·_Remoto-334155?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Sevilla o remoto"/>
+</p>
+
+<a href="https://github.com/raulramalf"><img src="https://komarev.com/ghpvc/?username=raulramalf&label=Visitas+al+perfil&color=6366f1&style=flat-square" alt="Visitas"/></a>
 
 </div>
 
----
+<br/>
 
-## 👨‍💻 Sobre mí
+> [!TIP]
+> **¿Tienes 30 segundos?** Desarrollador backend con experiencia en empresa desarrollando **módulos de Odoo (Python + PostgreSQL)** e **integraciones de APIs**. Programo en **Java/Spring Boot, PHP/Laravel y Node**, con frontend en **React, Vue y Angular**, y automatizo procesos con **n8n, Make e IA**. Titulado en **DAW (2026)**. Busco puesto en **Sevilla o en remoto**.
 
-Desarrollador de software con experiencia real en **backend**: módulos de **Odoo** a medida en Python, **integración de APIs externas** y bases de datos **PostgreSQL**. Me muevo con soltura en **Java**, y también trabajo con **PHP (Laravel/Symfony), Node.js y React**.
+<details>
+<summary><b>🇬🇧 English summary</b></summary>
+<br/>
 
-Me especializo en **automatizar procesos con IA**: flujos con **n8n** y **Make** que conectan formularios, CRM, bases de datos y canales de mensajería, para que un equipo deje de hacer a mano lo que puede hacer una máquina.
+Backend developer based in **Seville, Spain** (open to **remote**). Hands-on company experience building **custom Odoo modules (Python + PostgreSQL)**, integrating external APIs and customizing QWeb views and reports. Comfortable with **Java/Spring Boot, PHP/Laravel and Node.js**, plus **React, Vue and Angular** on the frontend. I specialise in **AI-driven process automation** with n8n and Make. Higher Technician degree in Web Application Development (2026). English: B2–C1.
 
-```yaml
-rol:        Desarrollador Backend / Full-Stack
-ubicación:  Sevilla, España · disponible en remoto
-foco:       Odoo · APIs REST · Java/Spring Boot · automatización con IA
-formación:  Técnico Superior en Desarrollo de Aplicaciones Web (CESUR, 2026)
-idiomas:    Español (nativo) · Inglés (B2–C1)
-busco:      Puesto de desarrollador/a de software — junior o intermedio
-```
+</details>
 
-## 💼 Experiencia
+<br/>
 
-| | Puesto | Empresa | Qué hice |
-|:-:|---|---|---|
-| 🟣 | **Desarrollador Backend** · 2026 | Ingetexia Projects | Módulos de Odoo en Python, integración de APIs externas, vistas e informes XML/QWeb, optimización de PostgreSQL |
-| 🔵 | **Desarrollador Web** · 2025 | CodeArts Solutions | Aplicaciones con React, PHP y JavaScript; proyectos con Docker, Symfony, Laravel y DynamoDB; flujo Git/GitHub en equipo |
+<img src="./assets/sections/aporto.svg" width="100%" alt="01 · Qué aporto a tu equipo"/>
 
-## 🚀 Proyectos destacados
+<img src="./assets/value.svg" width="100%" alt="Backend & ERP · Full-Stack Web · Automatización + IA"/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<br/><br/>
 
-### 🔎 [BrowseMe](https://github.com/raulramalf/BrowseMe)
-Auditoría SEO para pymes explicada en lenguaje sencillo. Reglas deterministas + **IA local (Ollama)** que solo interpreta lo verificado. Arquitectura hexagonal, protección anti-SSRF y tests.
+<img src="./assets/sections/trayectoria.svg" width="100%" alt="02 · Trayectoria"/>
 
-![Java](https://img.shields.io/badge/Java_25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Postgres](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<img src="./assets/timeline.svg" width="100%" alt="Trayectoria 2022 – hoy"/>
 
-[**▶ Demo**](https://browse-me.vercel.app) · [Código](https://github.com/raulramalf/BrowseMe)
+<details>
+<summary><b>💼 Ver experiencia en detalle</b></summary>
+<br/>
 
-</td>
-<td width="50%" valign="top">
+#### 🟣 Desarrollador Backend — Ingetexia Projects · ene 2026 – jun 2026 · Sevilla
+- Desarrollo de **módulos personalizados de Odoo en Python**, adaptados a los procesos internos de la empresa.
+- **Integración de APIs externas** con Odoo para centralizar datos y automatizar procesos operativos.
+- Personalización de **vistas, plantillas e informes con XML y QWeb**.
+- Gestión y **optimización de PostgreSQL** para mantener integridad y rendimiento.
+- Depuración y mantenimiento de código existente para mejorar la estabilidad.
 
-### 🧾 [Invoicely PRO](https://github.com/raulramalf/Invoicely-App)
-SaaS de facturación para autónomos y pymes: facturas, gastos, cálculo de **Modelo 303 (IVA) y 130 (IRPF)** y exportación de informes a PDF y Excel.
+#### 🔵 Desarrollador Web — CodeArts Solutions · ene 2025 – jun 2025 · Sevilla
+- Aplicaciones web con **React, PHP y JavaScript**.
+- Proyectos con **Docker, Symfony, Laravel y DynamoDB**.
+- Trabajo en equipo con **Git/GitHub** (ramas, pull requests, revisiones).
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Postgres](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+#### ⚪ Técnico de soporte informático — MPE · 2024 · Sevilla
+- Mantenimiento y configuración de equipos, resolución de incidencias de software.
 
-[Código](https://github.com/raulramalf/Invoicely-App)
+#### 🎓 Formación
+- **Técnico Superior en Desarrollo de Aplicaciones Web** — CESUR Cartuja (2024 – 2026)
+- **Técnico en Sistemas Microinformáticos y Redes** — CESUR Cartuja (2022 – 2024)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+</details>
 
-### 🏛️ [Selecto Asesores](https://github.com/raulramalf/SelectoAsesores)
-Plataforma para una asesoría: web pública, área de cliente y panel del asesor con roles, **2FA (TOTP)**, KPIs con Chart.js y un flujo **n8n** que propone noticias fiscales para aprobar.
+<br/>
 
-![Laravel](https://img.shields.io/badge/Laravel_12-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Vue](https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Postgres](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+<img src="./assets/sections/proyectos.svg" width="100%" alt="03 · Proyectos destacados"/>
 
-[Código](https://github.com/raulramalf/SelectoAsesores)
+<p align="center">
+<a href="https://browse-me.vercel.app"><img src="./assets/projects/browseme.svg" width="49%" alt="BrowseMe"/></a>
+<a href="https://makeupbyyona.es"><img src="./assets/projects/makeup.svg" width="49%" alt="Makeup by Yona"/></a>
+</p>
+<p align="center">
+<a href="https://github.com/raulramalf/SelectoAsesores"><img src="./assets/projects/selecto.svg" width="49%" alt="Selecto Asesores"/></a>
+<a href="https://github.com/raulramalf/Invoicely-App"><img src="./assets/projects/invoicely.svg" width="49%" alt="Invoicely PRO"/></a>
+</p>
+<p align="center">
+<a href="https://rros-xi.vercel.app"><img src="./assets/projects/lily.svg" width="49%" alt="Lily OS"/></a>
+<a href="https://dungeons-for-dummies.vercel.app"><img src="./assets/projects/dungeons.svg" width="49%" alt="Dungeons for Dummies"/></a>
+</p>
 
-</td>
-<td width="50%" valign="top">
+<details>
+<summary><b>🔧 Cómo están construidos (decisiones técnicas)</b></summary>
+<br/>
 
-### 🌸 [Lily OS](https://github.com/raulramalf/RROS)
-Sistema operativo ligero en español sobre **Arch Linux** (Wayland): escritorio propio en Qt Quick, herramientas en C y CI que construye la ISO y la arranca en QEMU con ~150 comprobaciones.
+**🔎 [BrowseMe](https://github.com/raulramalf/BrowseMe)** — Java 25 · Spring Boot 4.1 · Spring AI · React 19 · PostgreSQL
+- **Arquitectura hexagonal**: dominio en Java puro; un test de **ArchUnit** falla si el dominio importa Spring, JPA o Jsoup.
+- La **nota de 0 a 10 la calcula el código**, nunca la IA: misma página, misma nota. 37 reglas (SEO, captación, diseño).
+- La IA local (**Ollama**) solo explica y prioriza hallazgos ya verificados; su salida se valida.
+- Descarga de páginas con **protección anti-SSRF**. Se distribuye con Docker Compose y como app de escritorio.
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Qt](https://img.shields.io/badge/Qt_6_/_QML-41CD52?style=flat-square&logo=qt&logoColor=white)
-![Arch](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
-![Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+**💄 Makeup by Yona** — Laravel 13 · Angular 21 · Stripe · MySQL — *web en producción, hecha en equipo*
+- **API REST en Laravel + SPA en Angular** standalone, independientes y comunicadas por HTTP.
+- Compra de cursos con **Stripe Checkout** (también como invitado): la cuenta se crea al confirmarse el pago con un **webhook firmado e idempotente**.
+- Contenido protegido validado en servidor, accesos con caducidad y avisos por correo, *rate limiting* en formularios.
+- Tests de backend (auth, pedidos, webhooks, ofertas) y despliegue propio con **Nginx + systemd**.
 
-[**▶ Web**](https://rros-xi.vercel.app) · [Código](https://github.com/raulramalf/RROS)
+**🏛️ [Selecto Asesores](https://github.com/raulramalf/SelectoAsesores)** — Laravel 12 · Vue 3 · Inertia · PostgreSQL · Redis
+- Monolito con **Inertia**: páginas Vue sin API intermedia. Tres áreas separadas por **middleware de rol**.
+- **2FA con TOTP** (código QR) y recuperación de contraseña. KPIs y retención con **Chart.js**.
+- Un flujo **n8n** envía noticias fiscales por webhook a una cola; el asesor las aprueba antes de publicarlas.
+- Entorno completo con **Docker Compose** (Nginx, PHP, PostgreSQL, Redis, Node) y tests con **Pest**.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**🧾 [Invoicely PRO](https://github.com/raulramalf/Invoicely-App)** — React · Node.js/Express · PostgreSQL
+- Cálculo de IVA e IRPF por factura y **previsión trimestral de Modelos 303 y 130**.
+- **PDF vectorial** con PDFKit y exportación ejecutiva a Excel/CSV. **Multi-tenant** por usuario e **i18n ES/EN/DE**.
 
-### 🐉 [Dungeons for Dummies](https://github.com/raulramalf/Dungeons-for-Dummies)
-Compañero web para D&D 5.5e en español: fichas con exportación a PDF, campañas con calendario, bestiario y reto diario.
+**🌸 [Lily OS](https://github.com/raulramalf/RROS)** — C · Qt 6/QML · Arch Linux · GitHub Actions
+- Escritorio propio (**Lily Shell**, Qt Quick) sobre KWin/Wayland. Herramientas de sistema en **C** probadas con ASan/UBSan.
+- Una sola ISO que mide RAM, CPU y GPU en cada arranque y elige nivel. ~650 MB de RAM en reposo.
+- **CI** que construye la ISO y la arranca en **QEMU** con ~150 comprobaciones (BIOS, UEFI y cifrado).
 
-![Laravel](https://img.shields.io/badge/Laravel_13-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+**🐉 [Dungeons for Dummies](https://github.com/raulramalf/Dungeons-for-Dummies)** — Laravel 13 · PHP 8.5 · MySQL · Vite
+- Optimización real: vídeos de fondo **de 35 MB a ~3 MB**, fuentes autoalojadas, `three.js` cargado de forma diferida.
+- Despliegue de Laravel en **Vercel** (serverless) resolviendo sus limitaciones de disco y sesión.
 
-[**▶ Demo**](https://dungeons-for-dummies.vercel.app) · [Código](https://github.com/raulramalf/Dungeons-for-Dummies)
+</details>
 
-</td>
-<td width="50%" valign="top">
+<details>
+<summary><b>📁 Otros proyectos</b></summary>
+<br/>
 
-### 📋 [Taskflow](https://github.com/raulramalf/Taskflow)
-Gestor de proyectos Kanban full-stack: columnas con drag & drop, subtareas, gráficas en tiempo real y proyectos privados con invitación.
+| Proyecto | Qué es | Stack |
+|---|---|---|
+| [Taskflow](https://github.com/raulramalf/Taskflow) | Gestor Kanban con drag & drop, subtareas y gráficas | React · Laravel 11 · MySQL |
+| [Método ESN](https://github.com/raulramalf/Metodoesn) | Web y reservas para un centro de entrenamiento, en 3 idiomas | PHP 8 · SQLite · JS |
+| [Modus Operandi](https://github.com/raulramalf/ModusOperandi) | Migración de WordPress a web estática con CMS headless | Astro · Sanity · Cloudflare · Make |
+| [Portfolio](https://github.com/raulramalf/Portfole) | Mi portfolio personal | React 19 · Tailwind 4 · Framer Motion |
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Laravel](https://img.shields.io/badge/Laravel_11-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+</details>
 
-[Código](https://github.com/raulramalf/Taskflow)
+<br/>
 
-</td>
-</tr>
-</table>
+<img src="./assets/sections/stack.svg" width="100%" alt="04 · Stack tecnológico"/>
 
-## 🛠️ Stack
+<img src="./assets/marquee.svg" width="100%" alt="Tecnologías"/>
 
 <div align="center">
 
-**Backend**<br/>
-<img src="https://skillicons.dev/icons?i=py,java,spring,php,laravel,symfony,nodejs,express&perline=8" alt="Backend"/>
+<table>
+<tr>
+<td align="center" width="25%"><b>Backend</b><br/><br/><img src="https://skillicons.dev/icons?i=py,java,spring,php,laravel,symfony,nodejs,express&perline=4" alt="Backend"/></td>
+<td align="center" width="25%"><b>Frontend</b><br/><br/><img src="https://skillicons.dev/icons?i=react,ts,vue,angular,nextjs,astro,tailwind,js&perline=4" alt="Frontend"/></td>
+<td align="center" width="25%"><b>Datos</b><br/><br/><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,dynamodb&perline=3" alt="Datos"/></td>
+<td align="center" width="25%"><b>DevOps</b><br/><br/><img src="https://skillicons.dev/icons?i=docker,githubactions,linux,nginx,git,postman&perline=3" alt="DevOps"/></td>
+</tr>
+</table>
 
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=js,ts,react,vue,angular,nextjs,astro,tailwind&perline=8" alt="Frontend"/>
-
-**Datos · DevOps · Herramientas**<br/>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,githubactions,linux,git&perline=8" alt="Datos y DevOps"/>
-
-**ERP · Automatización · IA**<br/>
 <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Odoo"/>
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
 <img src="https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white" alt="Make"/>
 <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
 <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/>
 <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
 <img src="https://img.shields.io/badge/Jira_·_Scrum-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
 
 </div>
 
-## 📈 Actividad
+<br/>
 
-<div align="center">
+<img src="./assets/sections/actividad.svg" width="100%" alt="05 · Actividad"/>
 
-<img src="https://streak-stats.demolab.com?user=raulramalf&theme=tokyonight&hide_border=true&background=0D1326&ring=22D3EE&fire=C084FC&currStreakLabel=67E8F9&locale=es" alt="Racha de contribuciones" width="70%"/>
-
-<br/><br/>
+<img src="https://raw.githubusercontent.com/raulramalf/raulramalf/output/stats.svg" width="100%" alt="Estadísticas de GitHub"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raulramalf/raulramalf/output/github-snake-dark.svg"/>
@@ -164,8 +171,22 @@ Gestor de proyectos Kanban full-stack: columnas con drag & drop, subtareas, grá
   <img alt="Serpiente comiéndose mis contribuciones" src="https://raw.githubusercontent.com/raulramalf/raulramalf/output/github-snake-dark.svg" width="100%"/>
 </picture>
 
-</div>
+<br/><br/>
+
+<img src="./assets/sections/trabajo.svg" width="100%" alt="06 · Cómo trabajo"/>
+
+| | |
+|---|---|
+| 🧱 **Código mantenible** | Arquitectura clara (hexagonal, capas), tests donde importan y README que cualquiera puede seguir. |
+| 🔐 **Seguridad por defecto** | 2FA, webhooks firmados e idempotentes, *rate limiting*, protección anti-SSRF. |
+| 📦 **Hasta producción** | Docker, CI con GitHub Actions y despliegue en Vercel, Cloudflare o servidor propio. |
+| 🤖 **IA con criterio** | Uso IA para automatizar y acelerar, pero las reglas de negocio las decide el código y las reviso yo. |
+| 🤝 **Equipo** | Git con ramas y PRs, Jira y Scrum. Me adapto rápido a código existente: es lo que hice con Odoo. |
+
+<br/>
 
 <div align="center">
 <img src="./assets/footer.svg" width="100%" alt="¿Hablamos?"/>
+
+<a href="https://www.linkedin.com/in/raul-ram%C3%ADrez-alfaro-539433275/"><b>LinkedIn</b></a> · <a href="https://portfoleraul.vercel.app"><b>Portfolio</b></a> · <a href="https://github.com/raulramalf?tab=repositories"><b>Repositorios</b></a>
 </div>

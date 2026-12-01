@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" width="600" height="280" role="img" aria-label="Selecto Asesores">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1326"/><stop offset="1" stop-color="#121735"/></linearGradient>
+  <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  <linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#22c55e" stop-opacity=".22"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></radialGradient>
+  <clipPath id="c"><rect x="1" y="1" width="598" height="278" rx="18"/></clipPath>
+</defs>
+<style>
+    .sans { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Ubuntu Mono', Menlo, monospace; }
+    .up { animation: up .8s cubic-bezier(.2,.7,.2,1) both; }
+    @keyframes up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    .pulse { animation: pulse 2s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes pulse { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(3); opacity: 0; } }
+
+  .run { animation: run 7s linear infinite; }
+  @keyframes run { to { stroke-dashoffset: -1000; } }
+  .shine { animation: shine 6s ease-in-out infinite; }
+  @keyframes shine { 0%,55% { transform: translateX(-260px) skewX(-20deg); } 100% { transform: translateX(660px) skewX(-20deg); } }
+  .float { animation: float 6s ease-in-out infinite alternate; }
+  @keyframes float { to { transform: translate(-40px, 30px); } }
+  .nudge { animation: nudge 1.6s ease-in-out infinite; }
+  @keyframes nudge { 50% { transform: translateX(5px); } }
+  .d1 { animation-delay: .05s; } .d2 { animation-delay: .2s; } .d3 { animation-delay: .35s; } .d4 { animation-delay: .5s; } .d5 { animation-delay: .65s; }
+</style>
+<g clip-path="url(#c)">
+  <rect width="600" height="280" fill="url(#bg)"/>
+  <circle class="float" cx="540" cy="40" r="170" fill="url(#glow)"/>
+  <rect class="shine" x="0" y="-20" width="140" height="320" fill="url(#sh)"/>
+</g>
+<rect x="1" y="1" width="598" height="278" rx="18" fill="none" stroke="#1f2a44" stroke-width="1.5"/>
+<rect class="run" x="1" y="1" width="598" height="278" rx="18" fill="none" stroke="url(#ac)" stroke-width="2" pathLength="1000" stroke-dasharray="140 860" stroke-linecap="round"/>
+
+<g class="up d1"><rect x="28" y="28" width="56" height="56" rx="14" fill="url(#ac)"/><text x="56" y="64" text-anchor="middle" class="sans" font-size="21" font-weight="800" fill="#0a0f1f">SA</text></g>
+<text x="100" y="54" class="sans up d1" font-size="25" font-weight="800" fill="#e2e8f0">Selecto Asesores</text>
+<g class="up d2"><rect x="100" y="64" width="178" height="22" rx="11" fill="#22c55e" fill-opacity=".12" stroke="#22c55e" stroke-opacity=".45"/><circle cx="112" cy="75" r="3.5" fill="#22c55e"/><circle class="pulse" cx="112" cy="75" r="3.5" fill="#22c55e"/><text x="121" y="79.5" class="sans" font-size="12" font-weight="600" fill="#22c55e">Plataforma para asesoría</text></g>
+<text x="28" y="122" class="sans up d3" font-size="15" fill="#94a3b8">Web pública, área de cliente y panel del asesor con roles. KPIs con</text>
+<text x="28" y="144" class="sans up d3" font-size="15" fill="#94a3b8">Chart.js y un flujo n8n que propone noticias fiscales para aprobar.</text>
+<g class="up d4">
+<g><path d="M32 178 l4 4 l8 -9" fill="none" stroke="#22c55e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="48" y="183" class="sans" font-size="13" font-weight="600" fill="#e2e8f0">2FA con TOTP</text></g>
+<g><path d="M154.2672 178 l4 4 l8 -9" fill="none" stroke="#22c55e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="170.2672" y="183" class="sans" font-size="13" font-weight="600" fill="#e2e8f0">3 áreas con permisos</text></g>
+<g><path d="M332.9936 178 l4 4 l8 -9" fill="none" stroke="#22c55e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="348.9936" y="183" class="sans" font-size="13" font-weight="600" fill="#e2e8f0">Automatización n8n</text></g>
+</g>
+<g class="up d5">
+<rect x="28" y="230" width="85" height="24" rx="6" fill="#1e293b" fill-opacity=".8" stroke="#334155"/><text x="70" y="246" text-anchor="middle" class="mono" font-size="12" fill="#cbd5e1">Laravel 12</text>
+<rect x="119.612" y="230" width="51" height="24" rx="6" fill="#1e293b" fill-opacity=".8" stroke="#334155"/><text x="145" y="246" text-anchor="middle" class="mono" font-size="12" fill="#cbd5e1">Vue 3</text>
+<rect x="177.918" y="230" width="63" height="24" rx="6" fill="#1e293b" fill-opacity=".8" stroke="#334155"/><text x="209" y="246" text-anchor="middle" class="mono" font-size="12" fill="#cbd5e1">Inertia</text>
+<rect x="247.57" y="230" width="91" height="24" rx="6" fill="#1e293b" fill-opacity=".8" stroke="#334155"/><text x="293" y="246" text-anchor="middle" class="mono" font-size="12" fill="#cbd5e1">PostgreSQL</text>
+<rect x="345.77" y="230" width="51" height="24" rx="6" fill="#1e293b" fill-opacity=".8" stroke="#334155"/><text x="371" y="246" text-anchor="middle" class="mono" font-size="12" fill="#cbd5e1">Redis</text>
+<rect x="404.07599999999996" y="230" width="62" height="24" rx="6" fill="#1e293b" fill-opacity=".8" stroke="#334155"/><text x="435" y="246" text-anchor="middle" class="mono" font-size="12" fill="#cbd5e1">Docker</text>
+<text class="sans nudge" x="572" y="247" text-anchor="end" font-size="14" font-weight="700" fill="#22c55e">Ver código →</text>
+</g></svg>

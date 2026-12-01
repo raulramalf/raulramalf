@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="Proyectos destacados">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></linearGradient></defs>
+<style>
+    .sans { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Ubuntu Mono', Menlo, monospace; }
+    .up { animation: up .8s cubic-bezier(.2,.7,.2,1) both; }
+    @keyframes up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    .pulse { animation: pulse 2s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes pulse { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(3); opacity: 0; } }
+
+  .line { animation: line 1.4s cubic-bezier(.2,.7,.2,1) .2s both; transform-box: fill-box; transform-origin: left; }
+  @keyframes line { from { transform: scaleX(0); } }
+  .scan { animation: scan 3.5s ease-in-out 1.4s infinite; }
+  @keyframes scan { 0% { transform: translateX(0); opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translateX(1040px); opacity: 0; } }
+</style>
+<rect width="1200" height="84" rx="16" fill="#0a0f1f"/>
+<rect width="1200" height="84" rx="16" fill="url(#g)" fill-opacity=".06"/>
+<g class="up">
+  <text x="28" y="46" class="mono" font-size="15" font-weight="700" fill="#f472b6">03</text>
+  <text x="56" y="46" class="mono" font-size="15" fill="#475569">//</text>
+  <text x="84" y="47" class="sans" font-size="28" font-weight="800" fill="#e2e8f0">Proyectos destacados</text>
+  <text x="411" y="47" class="sans" font-size="14" fill="#64748b">pulsa una tarjeta para ver la demo o el código</text>
+</g>
+<rect class="line" x="28" y="64" width="1144" height="2" rx="1" fill="url(#g)"/>
+<circle class="scan" cx="34" cy="65" r="3" fill="#f472b6" style="filter: drop-shadow(0 0 4px #f472b6)"/>
+</svg>
